@@ -1,0 +1,9 @@
+{
+  "id": "san-jorge-96atme",
+  "nombre": "San Jorge",
+  "logo": "https://d20f60vzbd93dl.cloudfront.net/uploads/tienda_010715/tienda_010715_7dff86313f7cc4eee70c5f1148c8141cc3b8bc70_logo_small_85.png",
+  "mapas": [
+    "mapas/segundo-piso-san-jorge.svg",
+    "mapas/primer-piso-san-jorge.svg"
+  ]
+}
